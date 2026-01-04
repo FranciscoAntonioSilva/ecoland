@@ -1,0 +1,9 @@
+:root {
+    --primary-color: #9BC34A;
+    --cor-titulos: #5E7F2A;
+    --background-color: #EAF7F2;
+    --color-text-button: #FFCE00;
+
+    --transition: .3s ease;
+    --padding-button: 1em 2em;
+}

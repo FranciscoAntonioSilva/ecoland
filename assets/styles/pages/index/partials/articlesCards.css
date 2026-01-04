@@ -1,0 +1,98 @@
+.containerCard {
+    background-color: var(--primary-color);
+}
+
+.sectionCards {
+    width: 90%;
+    padding: 2em;
+    text-align: center; 
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+}
+
+.row .card {
+    flex: 1 0 auto;
+    text-align: center;
+    background-color: white;
+    border-radius: 1em;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0, 0, 0, .4);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.card .cardContent {
+    padding: 1em;
+    background-color: #fafafa;
+    flex-grow: 1; /*Faz com que o conteúdo do card ocupe o espaço disponível*/
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card a {
+    text-decoration: none;
+    display: block;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card_text {
+    color: black;
+    margin-block: .5em;
+}
+
+.btnCard {
+    max-width: 12.5em;
+    margin: 0 auto;
+}
+
+.btnVerMaisArtigos {
+    width: 100%;
+    max-width: 18.75em;
+    background-color: hsl(83, 50%, 47%);
+    padding: var(--padding-button);
+    border-radius: 1em;
+    margin: 0 auto;
+    text-decoration: none;
+    color: #FFCE00;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.btnVerMaisArtigos:hover {
+    background-color: color-mix(in srgb, hsl(83, 50%, 47%), black 10%);
+}
+
+.col-sm-12 {
+    width: 100%;
+}
+
+@media screen and (min-width: 46em) {
+    .col-md-6 {
+        width: calc(50% - 2em);
+    }
+}
+
+@media screen and (min-width: 75em) {
+    .sectionCards {
+        max-width: 75em;
+    }
+    
+    .col-xl-3 {
+        width: calc(25% - 2em);
+    }
+}

@@ -1,0 +1,19 @@
+.contentDetails {
+    margin-top: 1em;
+}
+
+.contentDetails summary  {
+    text-align: left;
+    font-size: 1.2em;
+    cursor: default;
+}
+
+.details_subtitle {
+    text-align: left;
+    letter-spacing: .2em;
+    margin-top: 1em;
+}
+
+.contentDetails details p {
+    margin-bottom: 1em;
+}

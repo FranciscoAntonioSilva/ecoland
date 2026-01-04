@@ -1,0 +1,43 @@
+.heroBanner {
+    background-image: url(../../../../images/pages/index/bg_ecoland_mobile.png);
+    background-position: center center;
+    background-size: contain;
+    aspect-ratio: 800 / 1200;
+    margin: auto;
+}
+
+.heroBanner_container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+}
+
+.heroBanner_logotipo,
+.heroBanner_logo {
+    max-width: 18.75em;
+    overflow: hidden;
+}
+
+.heroBanner_logotipo img,
+.heroBanner_logo img {
+    width: 100%;
+}
+
+@media screen and (min-width: 50em) {
+    .heroBanner {
+        background-image: url(../../../../images/pages/index/ecolandBanner1.png);
+        aspect-ratio: 1920 / 800;
+        max-height: 62.5em;
+    }
+
+    .heroBanner_logotipo {
+        max-width: 25em;
+    }
+
+    .heroBanner_logo {
+        max-width: 16em;
+    }
+}

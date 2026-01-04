@@ -1,0 +1,162 @@
+.containerHeader {
+    background-color: var(--primary-color);
+    position: sticky;
+    top: 0;
+}
+
+.topHeader {
+    max-width: 75em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: .5em 1em;
+    margin: 0 auto;
+    position: relative;
+}
+
+.topHeader_nav #menuToggle {
+    display: none;
+}
+
+.topHeader_nav .menuBtn {
+    position: absolute;
+    top: 2.2em;
+    right: 1em;
+    z-index: 2;
+    width: 1.5em;
+    height: 1.5em;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.topHeader_nav .menuBtn span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.topHeader_nav .slideMenu {
+    position: fixed;
+    top: 0;
+    right: -16em;
+    width: 16em;
+    height: 100%;
+    z-index: 1;
+    background-color: var(--primary-color);
+    padding-top: 6em;
+    transition: right var(--transition);
+}
+
+.topHeader_nav .slideMenu ul {
+    padding: 1em;
+    list-style: none;
+}
+
+.topHeader_nav .slideMenu li:not(:last-child) {
+    border-bottom: 2px solid rgba(255 255 255 / .1);
+}
+
+.topHeader_nav .slideMenu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 1em;
+}
+
+.topHeader_nav .slideMenu a:hover {
+    background-color: color-mix(in srgb, var(--primary-color), white 10%);
+}
+
+.topHeader_nav .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0 0 0 / .1);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity var(--transition);
+}
+
+#menuToggle:checked ~ .slideMenu {
+    right: 0;
+}
+
+#menuToggle:checked ~ .overlay {
+    pointer-events: auto;
+    opacity: 1;
+}
+
+#menuToggle:checked + .menuBtn span:nth-of-type(1) {
+    transform: rotate(45deg) translateY(15px);
+}
+
+#menuToggle:checked + .menuBtn span:nth-of-type(2) {
+    opacity: 0;
+}
+
+#menuToggle:checked + .menuBtn span:nth-of-type(3) {
+    transform: rotate(-45deg) translateY(-15px);
+}
+
+@media screen and (min-width: 50em) {
+    .topHeader_nav .menuBtn,
+    .topHeader_nav .overlay {
+        display: none;
+    }
+
+    .topHeader_nav .slideMenu {
+        position: initial;
+        width: initial;
+        padding: 0;
+    }
+
+    .topHeader_nav .slideMenu li {
+        display: inline-block;
+    }
+
+    .topHeader_nav .slideMenu li:not(:last-child) {
+        border-bottom: none;
+    }
+    
+}
+
+.btn {
+    text-decoration: none;
+    background-color: var(--primary-color);
+    color: var(--color-text-button);
+    font-weight: 700;
+    padding: var(--padding-button);
+    border-radius: 1em;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background-color: color-mix(in srgb, var(--primary-color), black 20%);
+}
+
+.btnVoltar {
+    margin-block: 2em;
+    padding-inline: 4em;
+}
+
+.alinhaBtnVoltar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    font-weight: 100;
+    padding: 1.5em;
+}

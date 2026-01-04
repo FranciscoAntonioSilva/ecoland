@@ -1,0 +1,42 @@
+.sectionContent {
+    padding: 1.5em;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 62em;
+}
+
+.sectionContent_title {
+    font-size: 1.8em;
+    letter-spacing: .2em;
+}
+
+.sectionContent_subtitle {
+    text-align: center;
+    letter-spacing: .2em;
+}
+
+.sectionContent_img {
+    padding-top: 1em;
+}
+
+.sectionContent_img img {
+    width: 80%;
+}
+
+.sectionContent_text {
+    text-align: justify;
+    font-size: 1.2em;
+    line-height: 1.5;
+    text-indent: 2.5em;
+    margin-top: 1em;
+}
+
+@media screen and (min-width: 50em) {
+    .sectionContent_title {
+        font-size: 2.5em;
+    }
+    
+    .sectionContent_img img {
+        width: 60%;
+    }
+}
